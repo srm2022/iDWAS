@@ -4,6 +4,6 @@ This repository contains Python source code used for the paper titled:
 
 The trained model has also been provided.
 
-Comments and questions are welcome to Dr Jatin Arora (jatinarora.ymca@gmail.com) and Seyed Mousavi (seyed_r_mousavi@yahoo.com).
+Comments and questions are welcome to Seyed Mousavi (seyed_r_mousavi@yahoo.com) and Jatin Arora (jatinarora.ymca@gmail.com).
 
 Thank you.
